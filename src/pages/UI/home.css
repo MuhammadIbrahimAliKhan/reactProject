@@ -1,0 +1,70 @@
+.premium-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 2rem;
+  background-color: #1e1715; /* Premium Sizzling Charcoal Brown */
+  border-bottom: 1px solid #2c211e;
+}
+
+/* --- REPLENI$H ANIMATED LOGO --- */
+.nav-brand {
+  font-weight: 900;
+  font-size: 1.6rem;
+  color: #ffffff;
+  cursor: pointer;
+  letter-spacing: 2px;
+  position: relative;
+  transition: all 0.3s ease;
+  animation: logoPulse 3s infinite ease-in-out;
+}
+
+@keyframes logoPulse {
+  0%, 100% {
+    transform: scale(1);
+    text-shadow: 0 0 0px rgba(241, 196, 15, 0);
+  }
+  50% {
+    transform: scale(1.03);
+    color: #f1c40f; /* Flashes into Sizzling Cheese Gold */
+    text-shadow: 0 0 15px rgba(241, 196, 15, 0.4);
+  }
+}
+
+.nav-links-list {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-item {
+  cursor: pointer;
+  font-weight: 500;
+  color: #ffffff;
+  transition: color 0.2s ease;
+}
+
+/* Sizzling Cheese Gold Highlight for active link */
+.nav-item.active {
+  color: #f1c40f; 
+}
+
+.nav-signup-btn {
+  padding: 0.6rem 1.4rem;
+  background-color: #ffffff;
+  color: #1e1715;
+  border: none;
+  border-radius: 50px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+}
+
+.nav-signup-btn:hover {
+  transform: translateY(-1px);
+  background-color: #f1c40f; /* Turns gold on hover */
+  box-shadow: 0 0 15px rgba(241, 196, 15, 0.4);
+}
